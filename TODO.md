@@ -7,7 +7,7 @@
 
 #### Neck
 - [x] SPP (Spatial Pyramid Pooling) [[Paper, TPAMI 2015](https://arxiv.org/abs/1406.4729)]
-  - Usage: `--pool SPP` (default: `--pool Max`)
+  - Usage: `--neck-pool SPP` (default: `--neck-pool None`)
 - [ ] SAM (Spatial Attention Module) [[Paper, ECCV 2018](https://arxiv.org/abs/1807.06521)]
 - [ ] PAN (Path Aggregation Network) [[Paper, CVPR 2018](https://arxiv.org/abs/1803.01534)]
 
