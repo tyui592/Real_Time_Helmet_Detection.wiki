@@ -54,11 +54,6 @@
 - [ ] Set learning rate per module differently
 - [ ] Validation durning training
 - [ ] Clean code
-- [ ] [Loading a torchscript model in c++](https://github.com/tyui592/pytorch_to_cpp)
-  - [x] Load model and Check prediction results ([outputs of python and c++ are slightly different](https://github.com/tyui592/pytorch_to_cpp/issues/2))
-  - [x] Run at cpu and gpu
-  - [ ] Demo
-    - [ ] Inference with a single image or a video
-    - [ ] Draw Bounding boxes
+- [x] Loading a torchscript model in c++
 - [ ] Multisclae prediction
 - [ ] Horizontal Flip prediction 
