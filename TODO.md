@@ -55,5 +55,6 @@
 - [ ] Validation durning training
 - [ ] Clean code
 - [x] Loading a torchscript model in c++
-- [ ] Multisclae prediction
-- [ ] Horizontal Flip prediction 
+- [ ] Multi-view voting
+  - [ ] Multisclae prediction
+  - [ ] Horizontal Flip prediction 
