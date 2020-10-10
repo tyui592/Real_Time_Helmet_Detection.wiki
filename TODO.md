@@ -55,6 +55,7 @@
 - [ ] Validation durning training
 - [ ] Clean code
 - [x] Loading a torchscript model in c++
+- [ ] Maintain aspect ratio of the input when evaluation
 - [ ] Multi-view voting
   - [ ] Multisclae prediction
   - [ ] Horizontal Flip prediction 
