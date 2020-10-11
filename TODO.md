@@ -59,3 +59,4 @@
 - [ ] Multi-view voting
   - [ ] Multisclae prediction
   - [ ] Horizontal Flip prediction 
+- [ ] Deployment with [Ainize](https://ainize.ai/dashboard)
