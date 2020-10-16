@@ -60,3 +60,4 @@
   - [ ] Multisclae prediction
   - [ ] Horizontal Flip prediction 
 - [ ] Deployment with [Ainize](https://ainize.ai/dashboard)
+- [ ] Multivariate Gaussian to generate heat map
