@@ -61,3 +61,4 @@
   - [ ] Horizontal Flip prediction 
 - [ ] Deployment with [Ainize](https://ainize.ai/dashboard)
 - [ ] Multivariate Gaussian to generate heat map
+- [ ] Upgrade to Pytorch 1.7.0
