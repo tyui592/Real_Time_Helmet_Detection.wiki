@@ -33,6 +33,7 @@
 - [ ] Smooth L1 Loss
 - [ ] DIoU Loss
 - [ ] IoU Loss
+- [ ] Group Normalization
 
 
 #### BoS (Bag of Specials)
